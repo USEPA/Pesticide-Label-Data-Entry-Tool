@@ -617,9 +617,9 @@ app_ui <- function() {
             class = "vertical-resize-card",
             card_header(
               fluidRow(
-                column(4, "Data Display", 
+                column(8, "Data Display", style="text-align: left;",
                        actionButton("vertical-resize-btn", label = icon("arrow-up"), class = "btn-link")),
-                column(4),
+                #column(4),
                 column(4, style = "text-align: right;")
               )
             ),

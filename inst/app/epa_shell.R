@@ -650,8 +650,14 @@ epa_footer <- function() {
 
     <footer class='footer' role='contentinfo'>
       <div class='l-constrain'>
-        <div class='footer__pre-footer'>
+       
+       
+      
+      <div class='footer__pre-footer'>
           <ul class='list list--footer-language-bar'>
+            <li><a href=mailto:pierce.amanda@epa.gov?subject='Web%20Tool%20Contact'>Contact LIGT Team: Scientific assistance</a></li>
+            <li><a href=mailto:pollesch.nathan@epa.gov?subject='Web%20Tool%20Contact'>Contact LIGT Team: Web tool technical assistance </a></li>
+            <!--  
             <li><a href='https://www.epa.gov/lep/assistance'>Assistance</a></li>
             <li><a href='https://espanol.epa.gov/'>Spanish</a></li>
             <li><a href='https://www.epa.gov/lep/arabic'>Arabic</a></li>
@@ -664,8 +670,10 @@ epa_footer <- function() {
             <li><a href='https://www.epa.gov/lep/russian'>Russian</a></li>
             <li><a href='https://www.epa.gov/lep/tagalog'>Tagalog</a></li>
             <li><a href='https://www.epa.gov/lep/vietnamese'>Vietnamese</a></li>
+            -->
           </ul>
         </div>
+        
 
         <div class='footer__content'>
           <a href='https://www.epa.gov/' aria-label='United States Environmental Protection Agency home'>

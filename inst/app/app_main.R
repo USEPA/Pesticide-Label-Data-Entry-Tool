@@ -346,7 +346,7 @@ my_theme <- bs_theme(
 
 app_ui <- function() {
   tagList(
-    epa_head("UST Data Entry Tool"),
+    epa_head("UST Label Information Gathering Tool"),
     tags$body(
       class = "path-themes not-front has-wide-template",
       id = "top",
@@ -508,7 +508,7 @@ app_ui <- function() {
             class = "vertical-resize-card",
             card_header(
               fluidRow(
-                column(6, tags$strong("UST Data Entry Tool")),
+                column(6, tags$strong("UST - Label Information Gathering Tool")),
                 column(
                   5,
                   style = "text-align: right;",

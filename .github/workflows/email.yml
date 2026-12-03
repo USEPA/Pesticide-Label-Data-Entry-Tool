@@ -1,0 +1,27 @@
+name: email notification
+
+on:
+    schedule:
+        - cron: '00 9 * * 1,4'
+
+env:
+  REPORT_DIR: /data/watchtower/pesticide-label/container-results
+
+jobs:
+    send-email:
+        runs-on: th877
+        steps:
+          - name: Send Email
+            uses: USEPA/email-report@main
+            with:
+                report_path: ${{ env.REPORT_DIR }}/*.html
+                recipients: ${{ vars.REPORT_RECIPIENTS }}
+                sender: ${{ vars.REPORT_SENDER }}
+                subject: "Pesticide Label Data Entry Tool Report"
+                body: |
+                    Hello,
+
+                    Please find attached the The Pesticide Label Data Entry Tool report.
+
+                    Best regards,
+                    

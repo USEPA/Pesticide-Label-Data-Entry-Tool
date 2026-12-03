@@ -2,7 +2,7 @@ name: Container Security Scan
 
 on:
   push:
-    branches: ['*']
+    branches: ['main']
   workflow_dispatch:
 
 jobs:
@@ -28,12 +28,3 @@ jobs:
           watchtower_path: /data/watchtower/pesticide-label/container-results
           trivy_vulnerability_reports_url: ${{ vars.TRIVY_VULNERABILITY_REPORTS_URL }}
           trivy_vulnerability_reports_ingest_token: ${{ secrets.TRIVY_VULNERABILITY_REPORTS_INGEST_TOKEN }}
-
-    
-  trufflehog:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Run Scan
-        uses: USEPA/ccte-secret-scan@main
-        with:
-          base_branch: ${{ github.event.repository.default_branch }}

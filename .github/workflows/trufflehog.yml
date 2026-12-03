@@ -1,0 +1,17 @@
+name: Trufflehog Scan
+
+on:
+  push:
+    branches: ['main']
+  pull_request:
+
+jobs:
+  trufflehog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Run Scan
+        uses: USEPA/ccte-secret-scan@main
+        with:
+          base_branch: ${{ github.event.repository.default_branch }}

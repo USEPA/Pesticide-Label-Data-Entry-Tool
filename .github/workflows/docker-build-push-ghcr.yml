@@ -1,0 +1,22 @@
+name: Docker Build and Push to GHCR
+
+on:
+    push:
+        branches: ['main']
+    workflow_dispatch:
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}-${{ github.head_ref || github.ref_name }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Use Docker GHCR Action
+        uses: USEPA/ccte-docker-build@main
+        with:
+          username: USEPA
+          password: ${{ secrets.GITHUB_TOKEN }}
+          image_name: ${{ env.IMAGE_NAME }}
+          
